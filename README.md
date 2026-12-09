@@ -15,7 +15,7 @@ Code and data for the ecological impact assessment of two hillsides (North and S
 -Scripts : Annotated R code used to create plots seen in EIA
 
 ## Tools
-- R version [2026.09.0]
+- R version [4.6.1]
 - R packages : readxl, dplyr, tidyr, stringr, ggplot2, vegan
 - QGIS [4.2], used for Phase 1 Map and Lochranza Habitat Map
 
